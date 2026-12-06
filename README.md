@@ -26,6 +26,14 @@
 
 <p align="center">
   <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/pointing-wojack.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/pointing-wojack-light.svg" />
+    <img src="assets/pointing-wojack.svg" alt="wojack looking at you" width="640" />
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/title-talk.svg" />
     <source media="(prefers-color-scheme: light)" srcset="assets/title-talk-light.svg" />
     <img src="assets/title-talk.svg" alt="want to talk to the wojack? here." />
