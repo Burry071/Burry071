@@ -1,10 +1,8 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: light) and (max-width: 600px)" srcset="assets/chud-wojack-mobile-light.svg" />
-    <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/chud-wojack-mobile.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/chud-wojack-light.svg" />
-    <source media="(prefers-color-scheme: dark)" srcset="assets/chud-wojack.svg" />
-    <img src="assets/chud-wojack.svg" alt="chud wojack" width="420" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/wojack-light.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="assets/wojack.svg" />
+    <img src="assets/wojack.svg" alt="wojack" width="300" />
   </picture>
 </p>
 
@@ -20,7 +18,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/terminal-whoami.svg" />
     <source media="(prefers-color-scheme: light)" srcset="assets/terminal-whoami-light.svg" />
-    <img src="assets/terminal-whoami.svg" alt="burry071 terminal: whoami and man fahad" width="720" />
+    <img src="assets/terminal-whoami.svg" alt="burry071 terminal: whoami and man fahad" width="400" />
   </picture>
 </p>
 
@@ -142,7 +140,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/terminal-now.svg" />
     <source media="(prefers-color-scheme: light)" srcset="assets/terminal-now-light.svg" />
-    <img src="assets/terminal-now.svg" alt="burry071 terminal: cat now.txt — shipping Sleeve v2.2.1, applying for funded ML internships" width="720" />
+    <img src="assets/terminal-now.svg" alt="burry071 terminal: cat now.txt — shipping Sleeve v2.2.1, applying for funded ML internships" width="400" />
   </picture>
 </p>
 
@@ -162,7 +160,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/terminal-shipped.svg" />
     <source media="(prefers-color-scheme: light)" srcset="assets/terminal-shipped-light.svg" />
-    <img src="assets/terminal-shipped.svg" alt="burry071 terminal: git log --shipped — GitLab MR !4804 and Hacktoberfest 2026" width="720" />
+    <img src="assets/terminal-shipped.svg" alt="burry071 terminal: git log --shipped — GitLab MR !4804 and Hacktoberfest 2026" width="400" />
   </picture>
 </p>
 
