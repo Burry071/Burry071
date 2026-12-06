@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="605" height="54" viewBox="0 0 605 54">
+    <style>
+    text { font-family: monospace; font-size: 26px; font-weight: bold; }
+  </style>
+  <text x="0" y="32" fill="#e6edf3">Shipped (the wojack keeps receipts)</text>
+  <rect x="0" y="44" width="72" height="4" rx="2" fill="#ff6b35"/>
+</svg>

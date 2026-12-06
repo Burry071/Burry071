@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="223" height="54" viewBox="0 0 223 54">
+    <style>
+    text { font-family: monospace; font-size: 26px; font-weight: bold; }
+  </style>
+  <text x="0" y="32" fill="#24292f">The main app</text>
+  <rect x="0" y="44" width="72" height="4" rx="2" fill="#d9480f"/>
+</svg>

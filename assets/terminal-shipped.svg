@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="241" viewBox="0 0 720 241" role="img">
+  <title>burry071@wojack — shipped</title>
+  <style>
+    text { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; font-size: 13.5px; }
+  </style>
+  <rect x="0.5" y="0.5" width="719" height="240" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
+  <rect x="1" y="1" width="718" height="31" rx="11" fill="#161b22"/>
+  <rect x="1" y="16" width="718" height="16" fill="#161b22"/>
+  <circle cx="22" cy="16" r="5" fill="#ff5f56"/>
+  <circle cx="40" cy="16" r="5" fill="#ffbd2e"/>
+  <circle cx="58" cy="16" r="5" fill="#27c93f"/>
+  <text x="360" y="20" text-anchor="middle" fill="#8b949e" font-size="12">burry071@wojack&#160;—&#160;shipped</text>
+  <line x1="1" y1="32" x2="719" y2="32" stroke="#30363d" stroke-width="1"/>
+    <text x="20" y="52" xml:space="preserve"><tspan fill="#3fb950">burry071</tspan><tspan fill="#8b949e">@wojack</tspan><tspan fill="#e6edf3">:</tspan><tspan fill="#58a6ff">~</tspan><tspan fill="#e6edf3">$&#160;</tspan><tspan fill="#e6edf3">git&#160;log&#160;--shipped&#160;--oneline</tspan></text>
+    <text x="20" y="90" xml:space="preserve"><tspan fill="#3fb950">*&#160;GitLab&#160;—&#160;contributing,&#160;because&#160;free&#160;swag&#160;is&#160;free&#160;swag.</tspan></text>
+    <text x="20" y="109" xml:space="preserve"><tspan fill="#e6edf3">&#160;&#160;My&#160;first&#160;MR,&#160;merged:&#160;a&#160;docs&#160;fix&#160;in&#160;GitLab's&#160;language&#160;server,&#160;!4804.</tspan></text>
+    <text x="20" y="128" xml:space="preserve"><tspan fill="#e6edf3">&#160;&#160;My&#160;contributor&#160;profile.</tspan></text>
+    <text x="20" y="166" xml:space="preserve"><tspan fill="#3fb950">*&#160;Hacktoberfest&#160;—&#160;2026,&#160;finished&#160;it.</tspan></text>
+    <text x="20" y="185" xml:space="preserve"><tspan fill="#e6edf3">&#160;&#160;Got&#160;the&#160;sticker&#160;pack,&#160;the&#160;certificate,&#160;and&#160;the&#160;DEV&#160;badge.</tspan></text>
+    <text x="20" y="223" xml:space="preserve"><tspan fill="#3fb950">burry071</tspan><tspan fill="#8b949e">@wojack</tspan><tspan fill="#e6edf3">:</tspan><tspan fill="#58a6ff">~</tspan><tspan fill="#e6edf3">$&#160;</tspan><tspan fill="#ff6b35">█</tspan></text>
+</svg>

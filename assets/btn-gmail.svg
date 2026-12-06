@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="48" viewBox="0 0 128 48" role="img" aria-label="Gmail">
+  <rect width="128" height="48" rx="8" fill="#ff6b35"/>
+  <g transform="translate(12,13)" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-linejoin="round">
+    <rect x="0.5" y="1" width="22" height="16" rx="2"/>
+    <path d="M0.5 3.2 11.5 11 22.5 3.2"/>
+  </g>
+  <text x="42" y="31" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#ffffff">Gmail</text>
+</svg>

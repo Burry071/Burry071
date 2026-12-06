@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="260" viewBox="0 0 720 260" role="img">
+  <title>burry071@wojack — now</title>
+  <style>
+    text { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; font-size: 13.5px; }
+  </style>
+  <rect x="0.5" y="0.5" width="719" height="259" rx="12" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+  <rect x="1" y="1" width="718" height="31" rx="11" fill="#ffffff"/>
+  <rect x="1" y="16" width="718" height="16" fill="#ffffff"/>
+  <circle cx="22" cy="16" r="5" fill="#ff5f56"/>
+  <circle cx="40" cy="16" r="5" fill="#ffbd2e"/>
+  <circle cx="58" cy="16" r="5" fill="#27c93f"/>
+  <text x="360" y="20" text-anchor="middle" fill="#57606a" font-size="12">burry071@wojack&#160;—&#160;now</text>
+  <line x1="1" y1="32" x2="719" y2="32" stroke="#d0d7de" stroke-width="1"/>
+    <text x="20" y="52" xml:space="preserve"><tspan fill="#1a7f37">burry071</tspan><tspan fill="#57606a">@wojack</tspan><tspan fill="#24292f">:</tspan><tspan fill="#0969da">~</tspan><tspan fill="#24292f">$&#160;</tspan><tspan fill="#24292f">cat&#160;now.txt</tspan></text>
+    <text x="20" y="90" xml:space="preserve"><tspan fill="#d9480f">shipping</tspan></text>
+    <text x="20" y="109" xml:space="preserve"><tspan fill="#24292f">&#160;&#160;Sleeve&#160;v2.2.1&#160;is&#160;out,&#160;still&#160;iterating.</tspan></text>
+    <text x="20" y="147" xml:space="preserve"><tspan fill="#d9480f">internships</tspan></text>
+    <text x="20" y="166" xml:space="preserve"><tspan fill="#24292f">&#160;&#160;Applying&#160;for&#160;funded&#160;ML&#160;research&#160;internships.</tspan></text>
+    <text x="20" y="185" xml:space="preserve"><tspan fill="#24292f">&#160;&#160;Fully&#160;funded&#160;ones&#160;only.&#160;I&#160;have&#160;bills&#160;to&#160;not&#160;pay.</tspan></text>
+    <text x="20" y="204" xml:space="preserve"><tspan fill="#24292f">&#160;&#160;If&#160;you've&#160;got&#160;one,&#160;mail&#160;me.</tspan></text>
+    <text x="20" y="242" xml:space="preserve"><tspan fill="#1a7f37">burry071</tspan><tspan fill="#57606a">@wojack</tspan><tspan fill="#24292f">:</tspan><tspan fill="#0969da">~</tspan><tspan fill="#24292f">$&#160;</tspan><tspan fill="#d9480f">█</tspan></text>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="130" height="48" viewBox="0 0 130 48" role="img" aria-label="GitLab">
+  <rect width="130" height="48" rx="8" fill="#d9480f"/>
+  <g transform="translate(10,12)" fill="#ffffff">
+    <path d="M12 22 2 2h5l5 13 5-13h5L12 22z"/>
+  </g>
+  <text x="40" y="31" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#ffffff">GitLab</text>
+</svg>

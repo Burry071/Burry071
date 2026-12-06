@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="168" viewBox="0 0 640 168">
+  <g>
+    <rect x="0.5" y="0.5" width="639" height="167" rx="12" fill="none" stroke="#d0d7de" stroke-width="1"/>
+    <rect x="0" y="0" width="5" height="168" rx="2" fill="#d9480f"/>
+    <text x="24" y="32" font-family="monospace" font-size="13" fill="#57606a">KIROWEEN</text>
+    <text x="24" y="58" font-family="monospace" font-size="26" font-weight="bold" fill="#d9480f">BlastGuard</text>
+    <text x="24" y="86" font-family="monospace" font-size="15" fill="#57606a">Kiroween 2026, Frankenstein category. Built solo.</text>
+    <text x="24" y="106" font-family="monospace" font-size="15" fill="#57606a">Scans public GitHub PRs for TypeScript blast radius</text>
+    <text x="24" y="126" font-family="monospace" font-size="15" fill="#57606a">and AWS cost / IAM spikes. 851 tests. Live dashboard.</text>
+    <text x="24" y="146" font-family="monospace" font-size="15" fill="#57606a">Deterministic engines first. Bedrock only summarizes.</text>
+  </g>
+</svg>

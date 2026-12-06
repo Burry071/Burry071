@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="400" viewBox="0 0 720 400" role="img" aria-labelledby="termTitle termDesc">
+  <title id="termTitle">burry071 terminal: whoami and man fahad</title>
+  <desc id="termDesc">Fahad Irshad, CS student at MNS UET Multan. Builds things that actually ship. Currently shipping Sleeve. Status: larping as a functional adult. man fahad: probably a nerd. Build stuff that works, not demo-day slides.</desc>
+  <style>
+    .win { animation: winIn .4s ease-out both; }
+    @keyframes winIn { from { opacity: 0; } to { opacity: 1; } }
+    text { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; font-size: 13.5px; }
+    .line.fade { opacity: 0; animation: fadeIn .25s ease-out forwards; }
+    @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+    .clip {
+      transform-box: fill-box;
+      transform-origin: left center;
+      transform: scaleX(0);
+      animation: typeW steps(20, end) forwards;
+    }
+    @keyframes typeW { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+    .cursor { fill: #ff6b35; animation: blink 1s steps(1, end) infinite; animation-delay: 5.63s; opacity: 0; }
+    @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+    .prompt-end { opacity: 0; animation: fadeIn .2s ease-out forwards; animation-delay: 5.63s; }
+    @media (prefers-reduced-motion: reduce) {
+      .win, .line.fade, .prompt-end { animation: none; opacity: 1; }
+      .clip { animation: none; transform: scaleX(1); }
+      .cursor { animation: none; opacity: 1; }
+    }
+  </style>
+  <g class="win">
+    <rect x="0.5" y="0.5" width="719" height="399" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
+    <rect x="1" y="1" width="718" height="31" rx="11" fill="#161b22"/>
+    <rect x="1" y="16" width="718" height="16" fill="#161b22"/>
+    <circle cx="22" cy="16" r="5" fill="#ff5f56"/>
+    <circle cx="40" cy="16" r="5" fill="#ffbd2e"/>
+    <circle cx="58" cy="16" r="5" fill="#27c93f"/>
+    <text x="360" y="20" text-anchor="middle" fill="#8b949e" font-size="12">burry071@wojack — zsh</text>
+    <line x1="1" y1="32" x2="719" y2="32" stroke="#30363d" stroke-width="1"/>
+    <clipPath id="c0"><rect class="clip" x="20" y="38" width="680" height="23" style="animation-duration:0.9s;animation-delay:0.4s"/></clipPath>
+    <text class="line cmd" x="20" y="52" xml:space="preserve" clip-path="url(#c0)" style="animation-delay:0.4s"><tspan fill="#3fb950">burry071</tspan><tspan fill="#8b949e">@wojack</tspan><tspan fill="#e6edf3">:</tspan><tspan fill="#58a6ff">~</tspan><tspan fill="#e6edf3">$ </tspan><tspan fill="#e6edf3">dmesg | tail -n 3</tspan></text>
+    <text class="line fade" x="20" y="71" xml:space="preserve" style="animation-delay:1.38s"><tspan fill="#6e7681">[  0.01]</tspan><tspan fill="#3fb950">  wojack.kernel       ok</tspan></text>
+    <text class="line fade" x="20" y="90" xml:space="preserve" style="animation-delay:1.56s"><tspan fill="#6e7681">[  0.04]</tspan><tspan fill="#3fb950">  sleeve.engine       ok</tspan></text>
+    <text class="line fade" x="20" y="109" xml:space="preserve" style="animation-delay:1.74s"><tspan fill="#6e7681">[  0.08]</tspan><tspan fill="#3fb950">  not_a_bot.target    ok</tspan></text>
+    <clipPath id="c1"><rect class="clip" x="20" y="133" width="680" height="23" style="animation-duration:0.67s;animation-delay:2.02s"/></clipPath>
+    <text class="line cmd" x="20" y="147" xml:space="preserve" clip-path="url(#c1)" style="animation-delay:2.02s"><tspan fill="#3fb950">burry071</tspan><tspan fill="#8b949e">@wojack</tspan><tspan fill="#e6edf3">:</tspan><tspan fill="#58a6ff">~</tspan><tspan fill="#e6edf3">$ </tspan><tspan fill="#e6edf3">whoami</tspan></text>
+    <text class="line fade" x="20" y="166" xml:space="preserve" style="animation-delay:2.77s"><tspan fill="#ff6b35">Fahad Irshad</tspan></text>
+    <text class="line fade" x="20" y="185" xml:space="preserve" style="animation-delay:2.97s"><tspan fill="#e6edf3">CS, 3rd semester, MNS UET Multan</tspan></text>
+    <text class="line fade" x="20" y="204" xml:space="preserve" style="animation-delay:3.17s"><tspan fill="#e6edf3">I build things that actually ship.</tspan></text>
+    <text class="line fade" x="20" y="223" xml:space="preserve" style="animation-delay:3.37s"><tspan fill="#8b949e">currently</tspan><tspan fill="#e6edf3">  shipping Sleeve</tspan></text>
+    <text class="line fade" x="20" y="242" xml:space="preserve" style="animation-delay:3.57s"><tspan fill="#8b949e">status</tspan><tspan fill="#e6edf3">     larping as a functional adult</tspan></text>
+    <clipPath id="c2"><rect class="clip" x="20" y="266" width="680" height="23" style="animation-duration:0.88s;animation-delay:3.87s"/></clipPath>
+    <text class="line cmd" x="20" y="280" xml:space="preserve" clip-path="url(#c2)" style="animation-delay:3.87s"><tspan fill="#3fb950">burry071</tspan><tspan fill="#8b949e">@wojack</tspan><tspan fill="#e6edf3">:</tspan><tspan fill="#58a6ff">~</tspan><tspan fill="#e6edf3">$ </tspan><tspan fill="#e6edf3">man fahad</tspan></text>
+    <text class="line fade" x="20" y="299" xml:space="preserve" style="animation-delay:4.83s"><tspan fill="#ff6b35">NAME</tspan></text>
+    <text class="line fade" x="20" y="318" xml:space="preserve" style="animation-delay:5.03s"><tspan fill="#e6edf3">    fahad — probably a nerd</tspan></text>
+    <text class="line fade" x="20" y="337" xml:space="preserve" style="animation-delay:5.23s"><tspan fill="#ff6b35">SYNOPSIS</tspan></text>
+    <text class="line fade" x="20" y="356" xml:space="preserve" style="animation-delay:5.43s"><tspan fill="#e6edf3">    build stuff that works, not demo-day slides</tspan></text>
+    <text class="prompt-end" x="20" y="375" xml:space="preserve"><tspan fill="#3fb950">burry071</tspan><tspan fill="#8b949e">@wojack</tspan><tspan fill="#e6edf3">:</tspan><tspan fill="#58a6ff">~</tspan><tspan fill="#e6edf3">$ </tspan><tspan class="cursor" fill="#ff6b35">█</tspan></text>
+  </g>
+</svg>
